@@ -32,47 +32,7 @@ This is a Django-based e-commerce web application project built in `d:\\assignme
 - python-decouple
 - Optional: `stripe` if Stripe payment integration is implemented elsewhere in the project
 
-## Setup
 
-1. Open a terminal in the project root:
-   ```powershell
-   cd d:\assignment3\e_com_web
-   ```
-
-2. Create and activate a virtual environment:
-   ```powershell
-   python -m venv .venv
-   .venv\Scripts\activate
-   ```
-
-3. Install dependencies:
-   ```powershell
-   pip install django python-decouple
-   ```
-
-   If Stripe support is needed:
-   ```powershell
-   pip install stripe
-   ```
-
-4. Create or update the `.env` file in the project root with the following values:
-   ```env
-   SECRET_KEY=your_django_secret_key
-   STRIPE_SECRET_KEY=your_stripe_secret_key
-   STRIPE_PUBLISHABLE_KEY=your_stripe_publishable_key
-   ```
-
-5. Apply database migrations:
-   ```powershell
-   python manage.py migrate
-   ```
-
-6. Run the development server:
-   ```powershell
-   python manage.py runserver
-   ```
-
-7. Open the site in a browser at `http://127.0.0.1:8000/`
 
 ## Project Structure
 
@@ -85,28 +45,5 @@ This is a Django-based e-commerce web application project built in `d:\\assignme
 - `media/` — media upload storage
 - `templates/` — shared HTML templates
 
-## Environment Variables
 
-The project uses `python-decouple` to load secrets from `.env`.
 
-Required values:
-- `SECRET_KEY`
-- `STRIPE_SECRET_KEY`
-- `STRIPE_PUBLISHABLE_KEY`
-
-## Notes
-
-- The database and media directories are excluded from version control via `.gitignore`.
-- If you add additional dependencies, consider creating a `requirements.txt` file:
-  ```powershell
-  pip freeze > requirements.txt
-  ```
-
-## Admin
-
-Create a superuser to access Django admin:
-```powershell
-python manage.py createsuperuser
-```
-
-Then visit `http://127.0.0.1:8000/admin/`.
